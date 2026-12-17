@@ -1,0 +1,61 @@
+<!-- out:DSettings.dc.html -->
+<!-- title:B+C · 설정과 업데이트 -->
+[[inc:d_top]]
+<header style="height: 52px; flex-shrink: 0; display: flex; align-items: center; padding: 0 20px; border-bottom: 1px solid var(--line); position: relative">
+<div aria-hidden="true" style="display: flex; gap: 8px"><span style="width: 12px; height: 12px; border-radius: 50%; background: #FF5F57"></span><span style="width: 12px; height: 12px; border-radius: 50%; background: #FEBC2E"></span><span style="width: 12px; height: 12px; border-radius: 50%; background: #28C840"></span></div>
+<span style="position: absolute; left: 0; right: 0; text-align: center; font-size: 16px; pointer-events: none">설정</span>
+</header>
+<div style="flex: 1; min-height: 0; overflow: auto; padding: 24px 32px 20px; display: flex; flex-direction: column; gap: 24px">
+
+<section style="display: flex; flex-direction: column; gap: 12px; padding: 16px 20px; border-radius: 16px; background: var(--surface); box-shadow: 0 1px 2px rgb(60 40 20 / .06)">
+<div style="display: flex; align-items: flex-start; gap: 16px">
+<span style="width: 40px; height: 40px; border-radius: 12px; background: var(--accent); color: var(--on-accent); display: grid; place-items: center; flex-shrink: 0">[[i:download:20]]</span>
+<div style="flex: 1; display: flex; flex-direction: column; gap: 4px">
+<h1 style="margin: 0; font-size: 17px; font-weight: 400; line-height: 1.35">새 버전 1.1.0 이 나왔어요</h1>
+<span style="font-size: 13px; color: var(--text2)">모자이크를 붓으로 칠할 때 더 부드러워졌어요. 자동 보정이 어두운 사진을 더 잘 살려요.</span>
+</div>
+</div>
+<div style="display: flex; gap: 8px; justify-content: flex-end">
+<button style="height: 36px; padding: 0 16px; border-radius: 999px; color: var(--text2)">나중에</button>
+<button style="height: 36px; padding: 0 20px; border-radius: 999px; background: var(--accent); color: var(--on-accent)">지금 업데이트</button>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 17px; font-weight: 400">화면</h2>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px"><span>모양</span>
+<div class="seg" role="radiogroup" aria-label="화면 모양" style="grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2px; width: 300px">
+<button role="radio" aria-checked="true" style="height: 30px">맥 설정 따름</button>
+<button role="radio" aria-checked="false" style="height: 30px">밝게</button>
+<button role="radio" aria-checked="false" style="height: 30px">어둡게</button>
+</div></div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 17px; font-weight: 400">저장</h2>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px"><span>기본 형식</span>
+<div class="seg" role="radiogroup" aria-label="기본 저장 형식" style="grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2px; width: 300px">
+<button role="radio" aria-checked="true" style="height: 30px">원래대로</button>
+<button role="radio" aria-checked="false" style="height: 30px">JPG</button>
+<button role="radio" aria-checked="false" style="height: 30px">PNG</button>
+<button role="radio" aria-checked="false" style="height: 30px">HEIC</button>
+</div></div>
+<label style="display: flex; align-items: center; justify-content: space-between; gap: 16px"><span style="display: flex; flex-direction: column; line-height: 1.4"><span>원본은 그대로 두고 새 파일로 저장</span><span style="font-size: 12px; color: var(--text2)">끄면 저장할 때마다 덮어쓸지 물어봐요</span></span><input type="checkbox" switch checked></label>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 17px; font-weight: 400">업데이트</h2>
+<label style="display: flex; align-items: center; justify-content: space-between; gap: 16px"><span style="display: flex; flex-direction: column; line-height: 1.4"><span>새 버전 자동으로 받기</span><span style="font-size: 12px; color: var(--text2)">지금 버전 1.0.0 · 마지막 확인 오늘 14:02</span></span><input type="checkbox" switch checked></label>
+<div style="display: flex; gap: 8px">
+<button style="height: 32px; padding: 0 14px; border-radius: 999px; box-shadow: inset 0 0 0 1px var(--line)">업데이트 확인</button>
+<button style="height: 32px; padding: 0 14px; border-radius: 999px; color: var(--text2)">이전 버전으로 되돌리기</button>
+</div>
+</section>
+
+<section style="display: flex; align-items: center; gap: 16px; padding-top: 16px; border-top: 1px solid var(--line); margin-top: auto">
+<span style="font-size: 20px">ImageROAD</span>
+<span style="font-size: 12px; color: var(--text2); flex: 1">1.0.0 · made by. Nevertheless_D</span>
+<button style="height: 32px; padding: 0 14px; border-radius: 999px; color: var(--text2); display: flex; align-items: center; gap: 6px">진단 정보 보기</button>
+</section>
+</div>
+[[inc:b_tail]]

@@ -1,0 +1,80 @@
+<!-- out:DCrop.dc.html -->
+<!-- title:B+C · 자르기·돌리기 -->
+<!-- set:FILE=coffee.jpg -->
+<!-- set:META=600 × 400 · JPG -->
+<!-- set:PANEL=작업 기록과 자르기 -->
+<!-- set:PH=476 -->
+[[inc:d_top]]
+[[inc:d_head]]
+<div style="flex: 1; min-height: 0; display: flex">
+[[inc:d_print_open]]
+<img src="[[u:coffee]]" alt="나무 탁자 위의 에스프레소 잔" style="width: 100%; height: 100%; object-fit: cover; display: block; transform: rotate(-2.5deg) scale(1.08)">
+<div style="position: absolute; left: 76px; top: 29px; width: 520px; height: 390px; box-shadow: 0 0 0 9999px rgb(30 24 20 / .6); outline: 1px solid rgb(255 255 255 / .9)">
+<span style="position: absolute; left: 33.33%; top: 0; bottom: 0; width: 1px; background: rgb(255 255 255 / .45)"></span>
+<span style="position: absolute; left: 66.66%; top: 0; bottom: 0; width: 1px; background: rgb(255 255 255 / .45)"></span>
+<span style="position: absolute; top: 33.33%; left: 0; right: 0; height: 1px; background: rgb(255 255 255 / .45)"></span>
+<span style="position: absolute; top: 66.66%; left: 0; right: 0; height: 1px; background: rgb(255 255 255 / .45)"></span>
+<span style="position: absolute; left: -3px; top: -3px; width: 22px; height: 22px; border-left: 4px solid #FFFFFF; border-top: 4px solid #FFFFFF; border-top-left-radius: 4px"></span>
+<span style="position: absolute; right: -3px; top: -3px; width: 22px; height: 22px; border-right: 4px solid #FFFFFF; border-top: 4px solid #FFFFFF; border-top-right-radius: 4px"></span>
+<span style="position: absolute; left: -3px; bottom: -3px; width: 22px; height: 22px; border-left: 4px solid #FFFFFF; border-bottom: 4px solid #FFFFFF; border-bottom-left-radius: 4px"></span>
+<span style="position: absolute; right: -3px; bottom: -3px; width: 22px; height: 22px; border-right: 4px solid #FFFFFF; border-bottom: 4px solid #FFFFFF; border-bottom-right-radius: 4px"></span>
+<span style="position: absolute; left: 8px; top: 8px; padding: 2px 10px; border-radius: 999px; background: rgb(0 0 0 / .55); color: #FFFFFF; font-size: 12px">464 × 348 · 4:3</span>
+</div>
+</div>
+</div>
+<div style="position: absolute; left: 50%; bottom: 100px; transform: translateX(-50%); width: 360px; display: flex; flex-direction: column; align-items: center; gap: 4px">
+<span style="font-size: 14px; color: var(--accent-ink)">−2.5°</span>
+<div aria-hidden="true" style="width: 100%; height: 16px; background: repeating-linear-gradient(90deg, var(--text2) 0 1px, transparent 1px 12px); opacity: .5"></div>
+<span aria-hidden="true" style="width: 2px; height: 20px; margin-top: -20px; background: var(--accent); border-radius: 1px"></span>
+<span style="font-size: 12px; color: var(--text2)">끌어서 기울기를 바로잡아요</span>
+</div>
+[[toolD:crop]]
+</main>
+
+[[inc:d_panel_open]]
+<section style="display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; align-items: baseline; justify-content: space-between">
+<h1 class="t" style="margin: 0; font-size: 20px; font-weight: 400; line-height: 1.3">작업 기록</h1>
+<span style="font-size: 12px; color: var(--text2)">끄면 그 단계만 빠져요</span>
+</div>
+<ol style="list-style: none; margin: 0; padding: 0">
+<li><label style="display: flex; align-items: center; gap: 12px; padding: 8px 12px; margin: 4px -12px 0; border-radius: 10px; background: var(--accent-soft); color: var(--accent-ink)"><input type="checkbox" checked><span style="flex: 1">자르기 · 돌리기</span><span style="font-size: 12px">지금 고치는 중</span></label></li>
+</ol>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 17px; font-weight: 400">비율</h2>
+<div class="seg" role="radiogroup" aria-label="자르는 비율" style="grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2px">
+<button role="radio" aria-checked="false" style="height: 32px">자유</button>
+<button role="radio" aria-checked="false" style="height: 32px">원본</button>
+<button role="radio" aria-checked="false" style="height: 32px">1:1</button>
+<button role="radio" aria-checked="true" style="height: 32px">4:3</button>
+<button role="radio" aria-checked="false" style="height: 32px">3:2</button>
+<button role="radio" aria-checked="false" style="height: 32px">16:9</button>
+<button role="radio" aria-checked="false" style="height: 32px">9:16</button>
+<button role="radio" aria-checked="false" aria-label="가로 세로 바꾸기" title="가로 세로 바꾸기 (X)" style="height: 32px; display: grid; place-items: center">[[i:rotate-cw:16]]</button>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 17px; font-weight: 400">돌리기 · 뒤집기</h2>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px">
+<button aria-label="왼쪽으로 90도" title="왼쪽으로 90° (⌘[)" style="height: 40px; border-radius: 10px; background: var(--well); display: grid; place-items: center">[[i:rotate-ccw:18]]</button>
+<button aria-label="오른쪽으로 90도" title="오른쪽으로 90° (⌘])" style="height: 40px; border-radius: 10px; background: var(--well); display: grid; place-items: center">[[i:rotate-cw:18]]</button>
+<button aria-label="좌우 뒤집기" title="좌우 뒤집기" style="height: 40px; border-radius: 10px; background: var(--well); display: grid; place-items: center">[[i:flip-vertical-2:18]]</button>
+<button aria-label="상하 뒤집기" title="상하 뒤집기" style="height: 40px; border-radius: 10px; background: var(--well); display: grid; place-items: center">[[i:flip-horizontal-2:18]]</button>
+</div>
+<label style="display: flex; align-items: center; gap: 12px"><span style="width: 56px; flex-shrink: 0">기울기</span><input type="range" min="-45" max="45" step="0.5" value="-2.5"><span style="width: 48px; flex-shrink: 0; text-align: center; font-size: 12px; border-radius: 6px; background: var(--accent-soft); color: var(--accent-ink)">−2.5°</span></label>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 2px; padding: 12px 16px; border-radius: 12px; background: var(--well)">
+<span style="font-size: 12px; color: var(--text2)">자른 뒤 크기</span>
+<span style="font-size: 17px">464 × 348 px</span>
+<span style="font-size: 12px; color: var(--text2)">원본 600 × 400 px 중 67%</span>
+</section>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: auto">
+<button style="height: 40px; border-radius: 999px; box-shadow: inset 0 0 0 1px var(--line)">취소 (esc)</button>
+<button style="height: 40px; border-radius: 999px; background: var(--text); color: var(--surface); display: flex; align-items: center; justify-content: center; gap: 8px">[[i:check:16]]적용 (↩)</button>
+</div>
+[[inc:d_panel_close]]
+[[inc:a_tail]]

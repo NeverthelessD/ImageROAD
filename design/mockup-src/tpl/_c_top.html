@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>@@TITLE@@@@TITLESFX@@</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+[[fonts:C]]
+body{margin:0}
+.ir{--bg:#F7F5F0;--surface:#FFFFFF;--text:#1D1B18;--text2:#5F5A52;--line:#E2DED6;--accent:#2D6A4F;--on-accent:#F4FBF7;--accent-ink:#245A42;--accent-soft:#E2EFE8;--hover:rgb(29 27 24/.05);--well:#EFECE6;color-scheme:light}
+.ir.dark{--bg:#1C1B19;--surface:#252421;--text:#EEEAE3;--text2:#A39D93;--line:#383530;--accent:#6FBF97;--on-accent:#0F2419;--accent-ink:#8ED1AE;--accent-soft:#1F3329;--hover:rgb(238 234 227/.06);--well:#2B2926;color-scheme:dark}
+.ir{font-family:'Plex KR',-apple-system,sans-serif;word-break:keep-all;line-break:strict;font-variant-numeric:tabular-nums}
+.ir .t{font-family:'Hahmlet','Plex KR',serif}
+.ir button{font:inherit;color:inherit;border:0;background:transparent;cursor:pointer}
+.ir button:hover{background:var(--hover)}
+.ir :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.ir input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:16px;margin:0;background:linear-gradient(var(--line),var(--line)) center/100% 2px no-repeat}
+.ir input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:14px;border-radius:50%;background:var(--surface);border:2px solid var(--accent)}
+.ir input[type=checkbox]{accent-color:var(--accent);width:16px;height:16px;margin:0}
+</style>
+</helmet>
+<div class="ir {{mode}}" style="width: 100%; height: 760px; display: flex; flex-direction: column; background: var(--bg); color: var(--text); font-size: 13px; line-height: 1.5; overflow: hidden; border-radius: 12px; box-shadow: 0 0 0 1px var(--line); position: relative">

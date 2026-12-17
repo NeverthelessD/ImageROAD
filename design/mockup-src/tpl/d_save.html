@@ -1,0 +1,53 @@
+<!-- out:DSave.dc.html -->
+<!-- title:B+C · 저장하기 -->
+<!-- set:FILE=coffee.jpg -->
+<!-- set:META=600 × 400 · JPG -->
+<!-- set:PANEL=작업 기록 -->
+<!-- set:PH=476 -->
+[[inc:d_top]]
+[[inc:d_head]]
+<div style="flex: 1; min-height: 0; display: flex">
+[[inc:d_print_open]]
+<img src="[[u:coffeeauto]]" alt="자동 보정한 에스프레소 사진" style="width: 100%; height: 100%; object-fit: cover; display: block">
+</div>
+</div>
+[[toolD:none]]
+</main>
+
+[[inc:d_panel_open]]
+<section style="display: flex; flex-direction: column; gap: 4px">
+<h1 class="t" style="margin: 0; font-size: 20px; font-weight: 400; line-height: 1.3">작업 기록</h1>
+<ol style="list-style: none; margin: 0; padding: 0">
+<li><label style="display: flex; align-items: center; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line)"><input type="checkbox" checked><span style="flex: 1">자르기 · 돌리기</span><span style="font-size: 12px; color: var(--text2)">4:3 · −2.5°</span></label></li>
+<li><label style="display: flex; align-items: center; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line)"><input type="checkbox" checked><span style="flex: 1">밝기 · 색</span><span style="font-size: 12px; color: var(--text2)">자동 보정</span></label></li>
+<li><label style="display: flex; align-items: center; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line); color: var(--text2)"><input type="checkbox"><span style="flex: 1; text-decoration: line-through">필터</span><span style="font-size: 12px">필름 40%</span></label></li>
+</ol>
+</section>
+[[inc:d_panel_close]]
+</div>
+
+<section class="glass" role="dialog" aria-label="저장하기" style="position: absolute; right: 16px; top: 60px; width: 340px; padding: 20px; border-radius: 20px; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: 20px; font-weight: 400">저장하기</h2>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 12px; color: var(--text2)">형식</span>
+<div class="seg" role="radiogroup" aria-label="저장 형식" style="grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2px">
+<button role="radio" aria-checked="true" style="height: 30px">JPG</button>
+<button role="radio" aria-checked="false" style="height: 30px">PNG</button>
+<button role="radio" aria-checked="false" style="height: 30px">HEIC</button>
+<button role="radio" aria-checked="false" style="height: 30px">WEBP</button>
+</div>
+</div>
+<label style="display: flex; align-items: center; gap: 12px"><span style="width: 40px; flex-shrink: 0">품질</span><input type="range" min="40" max="100" value="85"><span style="width: 32px; flex-shrink: 0; text-align: right">85</span></label>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<label style="display: flex; align-items: flex-start; gap: 8px; padding: 10px 12px; border-radius: 12px; background: var(--accent-soft); color: var(--accent-ink)"><input type="radio" name="how" checked style="accent-color: var(--accent); margin: 3px 0 0"><span style="display: flex; flex-direction: column; line-height: 1.4"><span>새 파일로 저장</span><span style="font-size: 12px">coffee_수정.jpg · 원본은 그대로 남아요</span></span></label>
+<label style="display: flex; align-items: flex-start; gap: 8px; padding: 10px 12px; border-radius: 12px"><input type="radio" name="how" style="accent-color: var(--accent); margin: 3px 0 0"><span style="display: flex; flex-direction: column; line-height: 1.4"><span>원본에 덮어쓰기</span><span style="font-size: 12px; color: var(--text2)">되돌릴 수 없어요</span></span></label>
+</div>
+<div style="display: flex; align-items: center; justify-content: space-between; font-size: 12px; color: var(--text2)"><span>464 × 348 px</span><span>약 90 KB</span></div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+<button style="height: 40px; border-radius: 999px; box-shadow: inset 0 0 0 1px var(--line)">취소</button>
+<button style="height: 40px; border-radius: 999px; background: var(--accent); color: var(--on-accent)">저장 (⌘S)</button>
+</div>
+</section>
+</div>
+</x-dc>
+[[inc:d_script]]
