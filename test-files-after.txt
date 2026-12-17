@@ -1,0 +1,19 @@
+/Users/runner/ImageROAD-시험:
+total 9360
+-rw-r--r--   1 runner  staff    18714 Dec 17 08:24 아이폰 사진_수정.heic
+-rw-r--r--   1 runner  staff    18714 Dec 17 08:24 아이폰 사진.heic
+-rw-r--r--   1 runner  staff   225253 Dec 17 08:24 사진_수정.png
+drwxr-xr-x  11 runner  staff      352 Dec 17 08:24 .
+drwxr-x---+ 41 runner  staff     1312 Dec 17 08:24 ..
+-rw-r--r--   1 runner  staff    45184 Dec 17 08:24 사진.jpg
+-rw-r--r--   1 runner  staff    45184 Dec 17 08:24 덮어쓰기.jpg
+-rw-r--r--   1 runner  staff       12 Dec 17 08:24 메모.pdf
+-rw-r--r--   1 runner  staff   225253 Dec 17 08:24 사진.png
+-rw-r--r--   1 runner  staff  4197968 Dec 17 08:24 스캔.tiff
+drwxr-xr-x   3 runner  staff       96 Dec 17 08:24 ImageROAD 결과
+
+/Users/runner/ImageROAD-시험/ImageROAD 결과:
+total 440
+-rw-r--r--   1 runner  staff  225253 Dec 17 08:24 사진_small.jpg
+drwxr-xr-x   3 runner  staff      96 Dec 17 08:24 .
+drwxr-xr-x  11 runner  staff     352 Dec 17 08:24 ..

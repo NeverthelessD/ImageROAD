@@ -1,0 +1,153 @@
+12-17 08:24:11 [2726] 화면 열림 · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) ImageROADShell/1.0.1
+12-17 08:24:11 [2726] GET  /                      200     0ms 
+12-17 08:24:11 [2726] GET  /css/app.css           200     3ms 
+12-17 08:24:11 [2726] GET  /js/icons.js           200     2ms 
+12-17 08:24:11 [2726] GET  /js/batch.js           200     0ms 
+12-17 08:24:11 [2726] GET  /js/core.js            200     0ms 
+12-17 08:24:11 [2726] GET  /js/editor.js          200     0ms 
+12-17 08:24:11 [2726] GET  /js/pipeline.js        200     0ms 
+12-17 08:24:11 [2726] GET  /js/main.js            200     0ms 
+12-17 08:24:11 [2726] GET  /api/ping              200     3ms 
+12-17 08:24:11 [2726] GET  /api/ping              200     0ms 
+12-17 08:24:11 [2726] GET  /api/ping              200     0ms 
+12-17 08:24:11 [2726] GET  /api/settings          200     0ms 
+12-17 08:24:11 [2726] GET  /api/recent            200     0ms 
+12-17 08:24:18 [2726] POST /api/open              200     6ms 
+12-17 08:24:19 [2726] POST /api/save              200     1ms 
+12-17 08:24:19 [2726] POST /api/save              200   173ms 
+12-17 08:24:20 [2726] POST /api/save              200     1ms 
+12-17 08:24:20 [2726] POST /api/save              200     1ms 
+12-17 08:24:21 [2726] POST /api/quit              200     0ms 
+12-17 08:24:22 [2932] GET  /api/ping              200     0ms 
+12-17 08:24:22 [2932] 화면 열림 · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) ImageROADShell/1.0.1
+12-17 08:24:22 [2932] GET  /                      200     0ms 
+12-17 08:24:22 [2932] GET  /css/app.css           200     0ms 
+12-17 08:24:22 [2932] GET  /js/main.js            200     0ms 
+12-17 08:24:22 [2932] GET  /js/icons.js           200     0ms 
+12-17 08:24:22 [2932] GET  /js/core.js            200     0ms 
+12-17 08:24:22 [2932] GET  /js/batch.js           200     0ms 
+12-17 08:24:22 [2932] GET  /js/editor.js          200     0ms 
+12-17 08:24:22 [2932] GET  /js/pipeline.js        200     0ms 
+12-17 08:24:22 [2932] GET  /api/settings          200     0ms 
+12-17 08:24:22 [2932] GET  /api/recent            200     0ms 
+12-17 08:24:22 [2932] POST /api/open              200     0ms 
+12-17 08:24:23 [2932] 화면 문제 · smoke ok: 편집 화면 준비 1024x1024
+12-17 08:24:23 [2932] POST /api/clientlog         200     3ms 
+12-17 08:24:30 [2932] POST /api/quit              200     2ms 
+12-17 08:24:32 [3130] GET  /api/ping              200     0ms 
+12-17 08:24:32 [3130] 화면 열림 · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) ImageROADShell/1.0.1
+12-17 08:24:32 [3130] GET  /                      200     0ms 
+12-17 08:24:32 [3130] GET  /css/app.css           200     0ms 
+12-17 08:24:32 [3130] GET  /js/icons.js           200     0ms 
+12-17 08:24:32 [3130] GET  /js/pipeline.js        200     0ms 
+12-17 08:24:32 [3130] GET  /js/core.js            200     0ms 
+12-17 08:24:32 [3130] GET  /js/editor.js          200     0ms 
+12-17 08:24:32 [3130] GET  /js/main.js            200     0ms 
+12-17 08:24:32 [3130] GET  /js/batch.js           200     0ms 
+12-17 08:24:32 [3130] GET  /api/settings          200     0ms 
+12-17 08:24:32 [3130] GET  /api/recent            200     0ms 
+12-17 08:24:32 [3130] POST /api/open              200     0ms 
+12-17 08:24:34 [3130] 화면 문제 · smoke ok: 편집 화면 준비 1024x1024
+12-17 08:24:34 [3130] POST /api/clientlog         200     0ms 
+12-17 08:24:40 [3130] POST /api/quit              200     0ms 
+12-17 08:24:41 [3450] GET  /api/ping              200     0ms 
+12-17 08:24:42 [3450] 화면 열림 · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) ImageROADShell/1.0.1
+12-17 08:24:42 [3450] GET  /                      200     0ms 
+12-17 08:24:42 [3450] GET  /css/app.css           200     0ms 
+12-17 08:24:42 [3450] GET  /js/pipeline.js        200     0ms 
+12-17 08:24:42 [3450] GET  /js/icons.js           200     0ms 
+12-17 08:24:42 [3450] GET  /js/main.js            200     0ms 
+12-17 08:24:42 [3450] GET  /js/editor.js          200     1ms 
+12-17 08:24:42 [3450] GET  /js/core.js            200     0ms 
+12-17 08:24:42 [3450] GET  /js/batch.js           200     0ms 
+12-17 08:24:43 [3450] GET  /api/settings          200     0ms 
+12-17 08:24:43 [3450] GET  /api/recent            200     0ms 
+12-17 08:24:43 [3450] POST /api/open              200     0ms 
+12-17 08:24:46 [3450] 화면 문제 · smoke ok: 편집 화면 준비 1024x1024
+12-17 08:24:46 [3450] POST /api/clientlog         200     1ms 
+12-17 08:24:50 [3450] POST /api/quit              200     0ms 
+12-17 08:24:51 [3664] GET  /api/ping              200     0ms 
+12-17 08:24:52 [3664] 화면 열림 · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) ImageROADShell/1.0.1
+12-17 08:24:52 [3664] GET  /                      200     0ms 
+12-17 08:24:52 [3664] GET  /css/app.css           200     0ms 
+12-17 08:24:52 [3664] GET  /js/icons.js           200     0ms 
+12-17 08:24:52 [3664] GET  /js/core.js            200     0ms 
+12-17 08:24:52 [3664] GET  /js/main.js            200     0ms 
+12-17 08:24:52 [3664] GET  /js/batch.js           200     0ms 
+12-17 08:24:52 [3664] GET  /js/pipeline.js        200     0ms 
+12-17 08:24:52 [3664] GET  /js/editor.js          200     0ms 
+12-17 08:24:53 [3664] GET  /api/settings          200     0ms 
+12-17 08:24:53 [3664] GET  /api/recent            200     0ms 
+12-17 08:24:53 [3664] POST /api/open              200     0ms 
+12-17 08:24:55 [3664] 화면 문제 · smoke ok: 편집 화면 준비 1024x1024
+12-17 08:24:55 [3664] POST /api/clientlog         200     1ms 
+12-17 08:24:59 [3664] POST /api/quit              200     0ms 
+12-17 08:25:01 [3872] GET  /api/ping              200     0ms 
+12-17 08:25:02 [3872] 화면 열림 · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) ImageROADShell/1.0.1
+12-17 08:25:02 [3872] GET  /                      200     0ms 
+12-17 08:25:02 [3872] GET  /css/app.css           200     0ms 
+12-17 08:25:02 [3872] GET  /js/icons.js           200     0ms 
+12-17 08:25:02 [3872] GET  /js/editor.js          200     0ms 
+12-17 08:25:02 [3872] GET  /js/pipeline.js        200     0ms 
+12-17 08:25:02 [3872] GET  /js/core.js            200     0ms 
+12-17 08:25:02 [3872] GET  /js/batch.js           200     0ms 
+12-17 08:25:02 [3872] GET  /js/main.js            200     0ms 
+12-17 08:25:02 [3872] GET  /api/settings          200     0ms 
+12-17 08:25:02 [3872] GET  /api/recent            200     0ms 
+12-17 08:25:02 [3872] POST /api/open              200     0ms 
+12-17 08:25:05 [3872] POST /api/save              200     4ms 
+12-17 08:25:05 [3872] POST /api/save              200     2ms 
+12-17 08:25:06 [3872] POST /api/save              200   257ms 
+12-17 08:25:07 [3872] POST /api/save              200     1ms 
+12-17 08:25:07 [3872] POST /api/batch/done        200     0ms 
+12-17 08:25:07 [3872] GET  /api/recent            200     0ms 
+12-17 08:25:08 [3872] 화면 문제 · smoke ok: 여러 장 끝 {"ok":4,"err":0,"stopped":false,"path":"/Users/runner/ImageROAD-시험/ImageROAD 결과/사진_small.png"}
+12-17 08:25:08 [3872] POST /api/clientlog         200     0ms 
+12-17 08:25:11 [3872] POST /api/quit              200     0ms 
+12-17 08:25:13 [4129] GET  /api/ping              200     0ms 
+12-17 08:25:14 [4129] 화면 열림 · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) ImageROADShell/1.0.1
+12-17 08:25:14 [4129] GET  /                      200     0ms 
+12-17 08:25:14 [4129] GET  /css/app.css           200     2ms 
+12-17 08:25:14 [4129] GET  /js/icons.js           200     0ms 
+12-17 08:25:14 [4129] GET  /js/pipeline.js        200     0ms 
+12-17 08:25:14 [4129] GET  /js/editor.js          200     0ms 
+12-17 08:25:14 [4129] GET  /js/core.js            200     0ms 
+12-17 08:25:14 [4129] GET  /js/batch.js           200     0ms 
+12-17 08:25:14 [4129] GET  /js/main.js            200     0ms 
+12-17 08:25:14 [4129] GET  /api/settings          200     0ms 
+12-17 08:25:14 [4129] GET  /api/recent            200     0ms 
+12-17 08:25:14 [4129] POST /api/update/check      200    65ms 
+12-17 08:25:19 [4129] POST /api/quit              200     0ms 
+12-17 08:25:20 [4260] GET  /api/ping              200     0ms 
+12-17 08:25:21 [4260] 화면 열림 · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) ImageROADShell/1.0.1
+12-17 08:25:21 [4260] GET  /                      200     0ms 
+12-17 08:25:21 [4260] GET  /css/app.css           200     0ms 
+12-17 08:25:21 [4260] GET  /js/icons.js           200     0ms 
+12-17 08:25:21 [4260] GET  /js/core.js            200     0ms 
+12-17 08:25:21 [4260] GET  /js/editor.js          200     0ms 
+12-17 08:25:21 [4260] GET  /js/pipeline.js        200     0ms 
+12-17 08:25:21 [4260] GET  /js/batch.js           200     0ms 
+12-17 08:25:21 [4260] GET  /js/main.js            200     0ms 
+12-17 08:25:22 [4260] GET  /api/settings          200     0ms 
+12-17 08:25:22 [4260] GET  /api/recent            200     0ms 
+12-17 08:25:35 [4260] POST /api/open              200     1ms 
+12-17 08:25:42 [4601] GET  /api/ping              200     0ms 
+12-17 08:25:43 [4601] POST /api/quit              200     0ms 
+12-17 08:25:44 [4842] GET  /api/ping              200     0ms 
+12-17 08:25:44 [4842] POST /api/quit              200     0ms 
+12-17 08:25:45 [4919] GET  /api/ping              200     0ms 
+12-17 08:25:48 [4992] GET  /api/ping              200     0ms 
+12-17 08:25:48 [4992] POST /api/update/restart    200     0ms 
+12-17 08:25:50 [5015] 화면 열림 · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) ImageROADShell/1.0.1
+12-17 08:25:50 [5015] GET  /                      200     0ms 
+12-17 08:25:50 [5015] GET  /css/app.css           200     0ms 
+12-17 08:25:50 [5015] GET  /js/icons.js           200     0ms 
+12-17 08:25:50 [5015] GET  /js/core.js            200     0ms 
+12-17 08:25:50 [5015] GET  /js/main.js            200     0ms 
+12-17 08:25:50 [5015] GET  /js/editor.js          200     0ms 
+12-17 08:25:50 [5015] GET  /js/pipeline.js        200     0ms 
+12-17 08:25:50 [5015] GET  /js/batch.js           200     0ms 
+12-17 08:25:50 [5015] GET  /api/settings          200     0ms 
+12-17 08:25:50 [5015] GET  /api/recent            200     0ms 
+12-17 08:25:51 [5015] GET  /api/ping              200     0ms 
+12-17 08:25:51 [5015] POST /api/quit              200     0ms 

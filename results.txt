@@ -1,0 +1,26 @@
+PASS  A1 앱을 열면 엔진이 준비됨
+PASS  A2 엔진이 Dock 앱 방식으로 켜짐(shell=native)
+PASS  A3 주소가 47963
+PASS  A4 화면이 앱 창(WKWebView)에서 열림
+PASS  A5 엔진이 ImageROAD 앱의 자식 (앱 2714 → 지킴이 2724 → 엔진 2726)
+PASS  I1 사진 5장(PNG · JPG · HEIC · TIFF)을 열고 PDF 는 거절 (열림 5 · 거절 1)
+PASS  I2 HEIC 를 화면이 그릴 수 있게 JPEG 로 (image/jpeg)
+PASS  I3 TIFF 를 PNG 로 (image/png)
+PASS  I4 새 파일로 저장 → 사진_수정.png
+PASS  I5 HEIC 로 저장 (sips) → 아이폰 사진_수정.heic
+PASS  I6 원본에 덮어쓰기 (같은 자리 · 임시 파일 없음)
+PASS  I7 여러 장: 원래 폴더 안 'ImageROAD 결과' 폴더에 저장
+PASS  S1 편집 화면이 사진을 읽고 그림판에 그림 (WKWebView)
+PASS  S2 여러 장 한꺼번에: 결과 폴더에 4장 이상
+PASS  B1 다시 열기 뒤에도 앱·엔진 그대로
+PASS  M1 창 맨 위를 끌면 창이 움직임 (moved 74 2)
+PASS  O1 앱이 파일을 받아 넣음
+PASS  O2 앱은 하나만
+PASS  C1 엔진 다시 켜짐
+PASS  C2 앱은 그대로
+PASS  D1 앱·엔진 모두 꺼짐
+PASS  E1 앱·엔진 모두 꺼짐
+PASS  F1 남은 엔진 없음
+PASS  G1 새로 열린 앱이 엔진을 켬
+PASS  G2 앱이 새로 열림 (4981 → 5012)
+PASS  G3 앱 하나만 떠 있음

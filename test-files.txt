@@ -1,0 +1,9 @@
+total 8880
+-rw-r--r--   1 runner  staff    18714 Dec 17 08:24 아이폰 사진.heic
+drwxr-xr-x   8 runner  staff      256 Dec 17 08:24 .
+drwxr-x---+ 41 runner  staff     1312 Dec 17 08:24 ..
+-rw-r--r--   1 runner  staff    45184 Dec 17 08:24 사진.jpg
+-rw-r--r--   1 runner  staff    45184 Dec 17 08:24 덮어쓰기.jpg
+-rw-r--r--   1 runner  staff       12 Dec 17 08:24 메모.pdf
+-rw-r--r--   1 runner  staff   225253 Dec 17 08:24 사진.png
+-rw-r--r--   1 runner  staff  4197968 Dec 17 08:24 스캔.tiff

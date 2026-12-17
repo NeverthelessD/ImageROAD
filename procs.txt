@@ -1,0 +1,5 @@
+--- A 실행 중
+ 2714     1 S    /Applications/ImageROAD.app/Contents/MacOS/ImageROAD
+ 2724  2714 S    /Users/runner/Library/Application Support/ImageROAD/bin/imageroad-engine
+ 2726  2724 S    /Users/runner/Library/Application Support/ImageROAD/bin/imageroad-engine
+--- D 종료 뒤
