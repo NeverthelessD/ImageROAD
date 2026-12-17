@@ -86,7 +86,7 @@ quit_app
 settings light "{\"smoke\":{\"screen\":\"edit\",\"paths\":[\"$T/사진.jpg\"],\"tool\":\"color\",\"auto\":true}}"
 launch; sleep 8
 screencapture -x "$OUT/shot-edit-color.png"
-check "S1 편집 화면이 사진을 읽음" bash -c "grep -q 'GET /api/file' '$SUP/requests.log'"
+check "S1 편집 화면이 사진을 읽고 그림판에 그림 (WKWebView)" bash -c "grep -q 'smoke ok: 편집 화면 준비' '$SUP/requests.log'"
 quit_app
 settings dark "{\"smoke\":{\"screen\":\"edit\",\"paths\":[\"$T/아이폰 사진.heic\"],\"tool\":\"mosaic\",\"mosaic\":[{\"type\":\"rect\",\"x\":0.3,\"y\":0.3,\"w\":0.25,\"h\":0.2},{\"type\":\"ellipse\",\"x\":0.6,\"y\":0.55,\"w\":0.2,\"h\":0.2}]}}"
 launch; sleep 8

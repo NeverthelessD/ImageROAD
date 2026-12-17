@@ -572,10 +572,14 @@ final class AppDelegate: NSObject, NSApplicationDelegate, WKNavigationDelegate, 
             item.image = symbol("arrow.uturn.backward", "실행 취소")
             item.label = "실행 취소"; item.toolTip = "실행 취소 (⌘Z)"; item.isBordered = true
             item.action = #selector(menuUndo)
+            item.autovalidates = false   // 켜고 끄기는 화면이 알려 준 대로 (맥이 저절로 켜지 않게)
+            item.isEnabled = (tbState["canUndo"] as? Bool) ?? false
         case AppDelegate.redoItem:
             item.image = symbol("arrow.uturn.forward", "다시 실행")
             item.label = "다시 실행"; item.toolTip = "다시 실행 (⇧⌘Z)"; item.isBordered = true
             item.action = #selector(menuRedo)
+            item.autovalidates = false
+            item.isEnabled = (tbState["canRedo"] as? Bool) ?? false
         case AppDelegate.saveItem:
             let b = NSButton(title: "저장하기", image: symbol("square.and.arrow.down", "저장하기") ?? NSImage(), target: self, action: #selector(menuSave))
             b.imagePosition = .imageLeading

@@ -283,9 +283,10 @@ async function runSmoke(sm) {
   if (sm.settings && !sm.paths.length) { PR.openSettings(); return; }
   const items = await PR.openPaths(sm.paths);
   if (!items.length) return;
-  if (sm.screen === 'batch') { BT.ids = []; BT.open(items); if (sm.run) { await wait(800); BT.run(); } return; }
+  if (sm.screen === 'batch') { BT.ids = []; BT.open(items); if (sm.run) { await wait(800); await BT.run(); PR.logClient('smoke ok: 여러 장 끝 ' + JSON.stringify(BT.done)); } return; }
   await ED.open(items[0], 'home');
   for (let i = 0; i < 40 && !ED.prev; i++) await wait(100);
+  if (ED.prev) PR.logClient(`smoke ok: 편집 화면 준비 ${ED.item.w}x${ED.item.h}`);
   if (sm.tool) ED.setTool(sm.tool);
   if (sm.auto) { ED.edit.color.auto = true; ED.commit(); ED.renderPanel(); ED.redraw(); }
   if (sm.filter) { ED.edit.filter.name = sm.filter; ED.commit(); ED.renderPanel(); ED.redraw(); }

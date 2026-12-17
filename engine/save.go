@@ -142,6 +142,9 @@ func (a *App) handleSave(w http.ResponseWriter, r *http.Request) {
 		}
 		final = it.path
 		staged := filepath.Join(it.Dir, "."+randID(4)+".imageroad-saving")
+		if st, err := os.Stat(final); err == nil {
+			defer os.Chmod(final, st.Mode().Perm()) // 원본의 권한 그대로
+		}
 		if err := copyPlain(tmp, staged); err != nil {
 			os.Remove(staged)
 			jsonError(w, 500, saveErr("덮어쓰기", final, err))
@@ -174,6 +177,7 @@ func (a *App) handleSave(w http.ResponseWriter, r *http.Request) {
 			return
 		}
 		tmp = ""
+		os.Chmod(final, 0o644) // 임시 파일은 나만 읽을 수 있게 만들어져서, 보통 파일처럼 바꿔요
 	}
 	name := composeHangul(filepath.Base(final))
 	if !meta.NoRecent {
