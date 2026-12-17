@@ -14,8 +14,19 @@
       · 2026-12-17 v4: 사용자 "아이콘은?" → 앱 아이콘 후보 3개(1 인화 한 장 · 2 사진 속 길 · 3 모자이크 모서리), 라이트 · 다크 · 64/32/16 크기
       · 2026-12-17 **확정**: 사용자 "1번으로 진행해줘. 맥os용과 윈도우 용 둘 다 만들어줘" → 아이콘 1(인화 한 장), 'B + C' 시안
 - [x] 2. 앱 제작 v1.0.0 (2026-12-17) — PaperROAD 구조 그대로 (Swift 껍데기 + WKWebView + Go 엔진 · Windows 는 같은 exe 가 실행기+엔진, Edge/Chrome 앱 창)
-- [ ] 3. 맥 빌드 서버 빌드 · smoke 시험
-- [ ] 4. 사용 가이드 이미지 + download/ImageROAD.zip + README '앱 받기'
+- [x] 3. 맥 빌드 서버 빌드 · smoke 시험 — v1.0.0 build=ok · smoke=ok (aa88630, 2026-12-17). 실제 맥 스크린샷으로 화면 확인
+- [x] 4. 사용 가이드 이미지(맥 · Windows) + download/ImageROAD.zip · ImageROAD-Windows.zip + README '앱 받기'
+
+## 내보낸 버전
+- v1.0.0 (2026-12-17) 첫 버전 — 맥 · Windows
+  - 맥 받기: https://github.com/NeverthelessD/ImageROAD/raw/main/download/ImageROAD.zip
+  - Windows 받기: https://github.com/NeverthelessD/ImageROAD/raw/main/download/ImageROAD-Windows.zip
+  - Windows 판은 리눅스에서 만들어요(scripts/build-win.sh) — 실제 Windows 에서는 아직 시험하지 못함(Edge/Chrome 화면은 리눅스 Chromium 으로 확인)
+
+## 다음에 내보낼 때 (순서)
+1. VERSION 올리기 → 커밋 · 푸시 → 맥 빌드 서버 결과(ci-results) build=ok · smoke=ok 확인 · 스크린샷 확인
+2. `bash scripts/build-win.sh --notes "바뀐 점"` (끝의 '맥 zip 없음' 오류는 다음 단계에서 해결돼요)
+3. `bash scripts/release.sh --notes "바뀐 점"` → releases/ · download/ 갱신 → 커밋 · 푸시 → 두 링크가 200 인지 확인
 
 ## 기능 (사용자 요청 2026-12-17)
 - 자르기 · 돌리기(90° · 뒤집기 · 기울기 바로잡기) — 도구 막대에서는 한 도구 '자르기·돌리기'
