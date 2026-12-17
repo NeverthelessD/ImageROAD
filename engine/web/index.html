@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ImageROAD</title>
+<link rel="icon" href="/icon.png">
+<link rel="preload" href="/fonts/GowunDodum-ko.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/app.css">
+<script>
+  // 화면 모양을 먼저 정해서 깜빡이지 않게 (설정은 엔진에서 다시 읽어요)
+  try { var a = localStorage.getItem('appearance') || 'system';
+    if (a === 'dark' || (a === 'system' && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.classList.add('dark'); } catch (e) {}
+</script>
+</head>
+<body>
+<div id="app">
+  <header id="top">
+    <button class="tbtn back webonly" id="backBtn" type="button" title="뒤로 (⌫)" hidden></button>
+    <div id="title" aria-live="polite"></div>
+    <div class="spacer"></div>
+    <button class="tbtn icon webonly" id="undoBtn" type="button" hidden></button>
+    <button class="tbtn icon webonly" id="redoBtn" type="button" hidden></button>
+    <button class="pill primary webonly" id="saveBtn" type="button" hidden></button>
+    <button class="tbtn icon webonly" id="settingsBtn" type="button" aria-label="설정" title="설정"></button>
+  </header>
+
+  <section class="screen" id="home" aria-label="처음 화면"></section>
+  <section class="screen" id="edit" aria-label="사진 고치기" hidden></section>
+  <section class="screen" id="batch" aria-label="여러 장 한꺼번에" hidden></section>
+</div>
+
+<div id="toasts" aria-live="polite"></div>
+<div id="dropveil"></div>
+<input type="file" id="fileInput" accept="image/*,.heic,.heif,.tif,.tiff" multiple hidden>
+
+<script src="/js/icons.js"></script>
+<script src="/js/core.js"></script>
+<script src="/js/pipeline.js"></script>
+<script src="/js/editor.js"></script>
+<script src="/js/batch.js"></script>
+<script src="/js/main.js"></script>
+</body>
+</html>
